@@ -2,7 +2,7 @@
 title: "网站更新记录"
 description: "记录网站版本、发布日期、新增与重要修订，以及对阅读和引用的影响。"
 author: SL
-version: "1.36.0"
+version: "1.37.0"
 created: "2026-11-02"
 updated: "2026-11-29"
 published: "2026-11-02"
@@ -11,6 +11,12 @@ kind: release
 ---
 
 网站版本记录一批公开内容与阅读结构的变化；每篇文章继续保留自己的版本和更新日期。
+
+<a id="v0-45-0"></a>
+
+## v0.45.0 · 2026-11-29
+
+为《二阶反思》的配套解读补齐[英文全文](https://sl-knowledge.github.io/knowledge-site-en/framework/methods/second-order-reflection-commentary-zh.html)，包括例子、表格、清单及附录。[中文解读](./framework/methods/second-order-reflection-commentary-zh.md)和英文解读可互相切换。
 
 <a id="v0-44-0"></a>
 
