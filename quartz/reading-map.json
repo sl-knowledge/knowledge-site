@@ -215,7 +215,8 @@
           "id": "health",
           "title": "健康与人体",
           "slugs": [
-            "science/why-weight-loss-slows-down"
+            "science/why-weight-loss-slows-down",
+            "science/why-weight-loss-slows-down-reading-guide"
           ]
         }
       ]
@@ -264,6 +265,15 @@
       "role": "体重与能量平衡科普",
       "bookReference": "反馈与动态系统",
       "readings": []
+    },
+    "science/why-weight-loss-slows-down-reading-guide": {
+      "section": "science",
+      "group": "health",
+      "role": "减重文章导读",
+      "bookReference": "反馈与动态系统",
+      "readings": [
+        "science/why-weight-loss-slows-down"
+      ]
     },
     "framework/methods/research-architecture": {
       "section": "theory",

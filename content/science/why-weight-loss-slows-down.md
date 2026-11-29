@@ -10,6 +10,8 @@ publish: true
 kind: "article"
 ---
 
+想快速了解全文，可以先读[简明导读](./why-weight-loss-slows-down-reading-guide.md)。
+
 “我已经吃得比以前少了，每天还坚持运动。第一周瘦了三磅，第二周又瘦了一磅，可到了第三周，体重却不动了。有时候甚至还涨了一磅。”
 
 很多减肥的人都有过这样的经历。
