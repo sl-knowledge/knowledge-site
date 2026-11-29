@@ -2,7 +2,7 @@
 title: "网站更新记录"
 description: "记录网站版本、发布日期、新增与重要修订，以及对阅读和引用的影响。"
 author: SL
-version: "1.34.0"
+version: "1.35.0"
 created: "2026-11-02"
 updated: "2026-11-29"
 published: "2026-11-02"
@@ -11,6 +11,12 @@ kind: release
 ---
 
 网站版本记录一批公开内容与阅读结构的变化；每篇文章继续保留自己的版本和更新日期。
+
+<a id="v0-43-0"></a>
+
+## v0.43.0 · 2026-11-29
+
+为[《二阶反思：把框架当作表现型》](./framework/methods/second-order-reflection.md)发布[中文配套解读 PDF](./framework/methods/second-order-reflection-commentary-zh.pdf)，并在正文开头增加阅读入口。
 
 <a id="v0-42-0"></a>
 
