@@ -199,6 +199,7 @@
           "slugs": [
             "framework/foundations/freedom-and-future-options",
             "applications/belief-gated-practice-loop",
+            "applications/explanation-of-last-resort",
             "applications/needs-and-generative-capability"
           ]
         }
@@ -677,6 +678,17 @@
       "readings": [
         "framework/methods/cf-grammar",
         "framework/methods/from-question-to-mechanism"
+      ]
+    },
+    "applications/explanation-of-last-resort": {
+      "section": "applications",
+      "group": "personal",
+      "role": "机制假说",
+      "bookReference": "归因、恢复与纠错",
+      "readings": [
+        "applications/belief-gated-practice-loop",
+        "applications/needs-and-generative-capability",
+        "applications/investment-evidence-self-check"
       ]
     },
     "applications/needs-and-generative-capability": {

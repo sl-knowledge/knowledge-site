@@ -2,9 +2,9 @@
 title: "理论应用"
 description: "从企业、经济循环、学习、语言、合作、控制与个人选择进入，区分领域框架、方法、案例与待检验假说。"
 author: SL
-version: "0.8.4"
+version: "0.8.5"
 created: "2026-11-02"
-updated: "2026-11-26"
+updated: "2026-11-28"
 published: "2026-11-02"
 publish: true
 kind: category
@@ -72,6 +72,8 @@ kind: category
 ## 信念、实践与个人选择
 
 - [信念门控的实践回路：宗教的一种生成机制](./belief-gated-practice-loop.md)：连接多种入口、实践结构、结果与归因的候选回路，附研究命题、记录卡及信息凝聚地图。
+
+- [最终解释的出口：信念框架中的一个机制](./explanation-of-last-resort.md)。考察信念怎样把不同结果纳入同一前提，以及这种归因何时帮助人恢复、何时削弱纠错。
 
 - [需求与生成能力的缺口：支持、选择与行为的一种机制框架](./needs-and-generative-capability.md)：区分需求、能力、支持、缓冲与感知路径，提出带时间条件的组合路径、六个研究命题和分析卡。
 
