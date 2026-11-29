@@ -98,7 +98,8 @@
           "title": "论证与分歧分析",
           "slugs": [
             "framework/methods/ethical-disagreement-map",
-            "framework/methods/second-order-reflection"
+            "framework/methods/second-order-reflection",
+            "framework/methods/second-order-reflection-commentary-zh"
           ]
         },
         {
@@ -379,6 +380,15 @@
       "bookReference": "第二部：表示与认识",
       "readings": [
         "framework/methods/ethical-disagreement-map"
+      ]
+    },
+    "framework/methods/second-order-reflection-commentary-zh": {
+      "section": "methods",
+      "group": "argument-analysis",
+      "role": "二阶反思配套解读",
+      "bookReference": "判断框架与反思",
+      "readings": [
+        "framework/methods/second-order-reflection"
       ]
     },
     "framework/methods/before-deciding": {

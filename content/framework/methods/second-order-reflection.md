@@ -10,7 +10,7 @@ publish: true
 kind: article
 ---
 
-[配套解读（中文 PDF）](./second-order-reflection-commentary-zh.pdf)。这份解读参照早期 v0.3 稿，语言例子的最新表述见正文第二节。
+[阅读配套解读](./second-order-reflection-commentary-zh.md)。这份解读参照早期 v0.3 稿，语言例子的最新表述见正文第二节。
 
 ## 导读
 
