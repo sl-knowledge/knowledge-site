@@ -2,15 +2,21 @@
 title: "网站更新记录"
 description: "记录网站版本、发布日期、新增与重要修订，以及对阅读和引用的影响。"
 author: SL
-version: "1.32.0"
+version: "1.33.0"
 created: "2026-11-02"
-updated: "2026-11-28"
+updated: "2026-11-29"
 published: "2026-11-02"
 publish: true
 kind: release
 ---
 
 网站版本记录一批公开内容与阅读结构的变化；每篇文章继续保留自己的版本和更新日期。
+
+<a id="v0-41-0"></a>
+
+## v0.41.0 · 2026-11-29
+
+上线[「科普」](./science/index.md)板块，在「健康与人体」下同步发表中英文版[《为什么少吃多动，体重却不一定一直下降？》](./science/why-weight-loss-slows-down.md) v0.2。
 
 <a id="v0-40-0"></a>
 

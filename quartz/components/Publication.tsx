@@ -77,6 +77,7 @@ const entries = [
   ["50", "哲学思想", "宇宙觉醒（三）：从星尘到思想", "从恒星、生命、思想到人，讨论信息场怎样通过它的显化开始认识自己。", "philosophy/cosmic-awakening-03-from-stardust-to-thought", "v0.22"],
   ["51", "哲学思想", "宇宙觉醒（四）：成为能够守护的那一部分", "从事实解释转向价值承诺，讨论善恶、守护、选择，以及这一框架的预测与推翻条件。", "philosophy/cosmic-awakening-04-becoming-the-part-that-can-protect", "v0.22"],
   ["52", "哲学思想", "宇宙觉醒·导读：前人走过的路", "按主题整理前人思想、相同点与差异，并收录《宇宙觉醒》v0.22 的完整参考文献。", "philosophy/cosmic-awakening-guide-earlier-paths", "v0.22"],
+  ["53","科普","为什么少吃多动，体重却不一定一直下降？","从糖原、水分和能量收支讲起，解释减重各阶段的变化，以及达到目标后怎样维持。","science/why-weight-loss-slows-down","v0.2"],
 ]
 
 export const PublicationMeta: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
