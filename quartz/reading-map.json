@@ -19,6 +19,17 @@
             "philosophy/cosmic-awakening-guide-earlier-paths",
             "philosophy/information-expansion-and-condensation"
           ]
+        },
+        {
+          "id": "human-behaviour-model",
+          "title": "人的行为完整模型",
+          "slugs": [
+            "philosophy/human-behaviour-overview",
+            "philosophy/framework-ordering-purposes",
+            "philosophy/human-purposes",
+            "philosophy/activity-and-purpose",
+            "philosophy/feedback-emotion-and-habit"
+          ]
         }
       ]
     },
@@ -260,6 +271,57 @@
     }
   ],
   "articles": {
+    "philosophy/human-behaviour-overview": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "系列总览",
+      "bookReference": "人的行为完整模型",
+      "readings": [
+        "philosophy/framework-ordering-purposes",
+        "philosophy/human-purposes",
+        "philosophy/activity-and-purpose",
+        "philosophy/feedback-emotion-and-habit"
+      ]
+    },
+    "philosophy/framework-ordering-purposes": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "框架",
+      "bookReference": "人的行为完整模型",
+      "readings": [
+        "philosophy/human-behaviour-overview",
+        "philosophy/human-purposes"
+      ]
+    },
+    "philosophy/human-purposes": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "目的",
+      "bookReference": "人的行为完整模型",
+      "readings": [
+        "philosophy/human-behaviour-overview",
+        "philosophy/activity-and-purpose"
+      ]
+    },
+    "philosophy/activity-and-purpose": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "活动与强度",
+      "bookReference": "人的行为完整模型",
+      "readings": [
+        "philosophy/human-behaviour-overview",
+        "philosophy/feedback-emotion-and-habit"
+      ]
+    },
+    "philosophy/feedback-emotion-and-habit": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "反馈、情绪与习惯",
+      "bookReference": "人的行为完整模型",
+      "readings": [
+        "philosophy/human-behaviour-overview"
+      ]
+    },
     "science/why-weight-loss-slows-down": {
       "section": "science",
       "group": "health",
