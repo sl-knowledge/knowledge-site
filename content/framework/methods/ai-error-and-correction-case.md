@@ -76,4 +76,4 @@ kind: "article"
 本文依据对2026年11月9日至10日一次对话的事后整理稿改编。记录由参与对话的 AI 起草；引语沿用其中的节选，部分来自语音转写，按可读性整理。不同会话阶段仅用于定位事件，未用界面标签确认模型身份或作性能比较。
 
 - Simon, H. A. (1962). [*The Architecture of Complexity*](https://www.jstor.org/stable/985254). *Proceedings of the American Philosophical Society*, 106(6), 467–482。
-- 相关案例：[从具体问题到生成机制](./from-question-to-mechanism.md)；[从伦理争论到论证分歧地图](./from-ethical-debate-to-argument-map.md)。
+- 相关案例：[从伦理争论到论证分歧地图](./from-ethical-debate-to-argument-map.md)。

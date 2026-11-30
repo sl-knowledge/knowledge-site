@@ -38,7 +38,6 @@ kind: category
 
 - [人机协作研究系统](../book/human-ai-research-system.md)：五部书稿的第五部，说明怎样长期维护表示、证据、预测、版本和修订记录。
 
-- [从具体问题到生成机制：一次人机协作研究的过程](./from-question-to-mechanism.md)：用六个步骤简要记录一次讨论怎样从具体问题形成机制草案。
 
 - [从伦理争论到论证分歧地图：一次人机协作研究](./from-ethical-debate-to-argument-map.md)：记录研究问题如何经由表示比较、主体区分与范围控制，转向论证分歧分析。
 

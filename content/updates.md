@@ -2,15 +2,21 @@
 title: "网站更新记录"
 description: "记录网站版本、发布日期、新增与重要修订，以及对阅读和引用的影响。"
 author: SL
-version: "1.41.0"
+version: "1.42.0"
 created: "2026-11-02"
-updated: "2026-11-29"
+updated: "2026-11-30"
 published: "2026-11-02"
 publish: true
 kind: release
 ---
 
 网站版本记录一批公开内容与阅读结构的变化；每篇文章继续保留自己的版本和更新日期。
+
+<a id="v0-50-0"></a>
+
+## v0.50.0 · 2026-11-30
+
+更新两站的阅读目录及相关文章链接。
 
 <a id="v0-49-0"></a>
 
@@ -66,12 +72,6 @@ kind: release
 
 上线[「科普」](./science/index.md)板块，在「健康与人体」下同步发表中英文版[《为什么少吃多动，体重却不一定一直下降？》](./science/why-weight-loss-slows-down.md) v0.2。
 
-<a id="v0-40-0"></a>
-
-## v0.40.0 · 2026-11-28
-
-中英文同步发表[《最终解释的出口：信念框架中的一个机制》](./applications/explanation-of-last-resort.md) v0.1，收入「理论应用」的「信念、实践与个人选择」。文章讨论同一种归因方式怎样帮助人从挫折中恢复，以及何时使反例难以推动纠错。
-
 <a id="v0-39-0"></a>
 
 ## v0.39.0 · 2026-11-27
@@ -108,29 +108,11 @@ kind: release
 
 新增[大语言模型入门](./learning/llm-introduction/index.md)板块，发布第一篇信息表示课程 v0.2，学习者版与教师版均提供中英文。教师版补上框架驱动的学习循环和认知失衡的站内链接。
 
-<a id="v0-35-1"></a>
-
-## v0.35.1 · 2026-11-26
-
-[信念门控的实践回路](./applications/belief-gated-practice-loop.md)恢复原题《信念门控的实践回路：宗教的一种生成机制》，中英文同步更新。
-
-<a id="v0-35-0"></a>
-
-## v0.35.0 · 2026-11-26
-
-恢复公开[《信念门控的实践回路》](./applications/belief-gated-practice-loop.md) v0.2 和[《从具体问题到生成机制：一次人机协作研究的过程》](./framework/methods/from-question-to-mechanism.md) v0.1.2。中英文目录、相关文章链接和语言切换同步恢复。《需求与生成能力的缺口》更新至 v0.2.2，恢复与实践回路的比较小节及相关引用。
-
 <a id="v0-34-0"></a>
 
 ## v0.34.0 · 2026-11-25
 
 为英文网站新增独立的纯英文社交分享图，并将英文页面的 Open Graph 与 Twitter 图片地址切换到新文件名。中文网站继续使用原有中文分享图；新的英文图片地址也避免 Telegram 沿用旧图片文件的缓存。
-
-<a id="v0-33-0"></a>
-
-## v0.33.0 · 2026-11-23
-
-按作者决定，将两份涉及信念与宗教参与的研究材料从中英文网站转回内部保存，删除公开正文、索引入口、文章关联与语言切换。《需求与生成能力的缺口》同步更新至 v0.2.1，删除与上述内部材料直接相连的小节和引用；其关于需求覆盖、能力、支持、缓冲与路径选择的主张不变。
 
 <a id="v0-32-0"></a>
 
@@ -208,7 +190,7 @@ kind: release
 
 ## v0.19.0 · 2026-11-10
 
-发表[《需求与生成能力的缺口》](./applications/needs-and-generative-capability.md)与[《约束、生成与人的价值》](./framework/foundations/constraints-generation-and-human-value.md)，均为 v0.2；同批另有一份研究材料，已在 v0.33.0 转回内部保存。将[《自由与逍遥》更新至 v0.2.1](./framework/foundations/freedom-and-future-options.md)，包括能力反馈与生成器的自我改写。
+发表[《需求与生成能力的缺口》](./applications/needs-and-generative-capability.md)与[《约束、生成与人的价值》](./framework/foundations/constraints-generation-and-human-value.md)，均为 v0.2。将[《自由与逍遥》更新至 v0.2.1](./framework/foundations/freedom-and-future-options.md)，包括能力反馈与生成器的自我改写。
 
 <a id="v0-18-0"></a>
 
@@ -245,24 +227,6 @@ kind: release
 ## v0.15.3 · 2026-11-08
 
 发表[《研究站整理与建设计划》](./site-development-plan.md)，列出术语、概念链接、中英文对应与持续检查的整理方向。中英文同步公开，并加入左侧目录与“关于”页。
-
-<a id="v0-15-2"></a>
-
-## v0.15.2 · 2026-11-08
-
-该版涉及的一份研究过程材料已在 v0.33.0 转回内部保存。
-
-<a id="v0-15-1"></a>
-
-## v0.15.1 · 2026-11-08
-
-该版涉及的一份研究过程材料已在 v0.33.0 转回内部保存。
-
-<a id="v0-15-0"></a>
-
-## v0.15.0 · 2026-11-08
-
-该版涉及的一份研究过程材料已在 v0.33.0 转回内部保存。
 
 <a id="v0-14-0"></a>
 
