@@ -2,7 +2,7 @@
 title: "哲学思想"
 description: "关于宇宙、结构形成、生命、认知与知识活动的哲学思考，保存研究方向背后的基本问题。"
 author: "SL"
-version: "0.7"
+version: "0.8"
 created: "2026-11-10"
 updated: "2026-11-29"
 published: "2026-11-10"
@@ -30,11 +30,16 @@ kind: "category"
 
 ## 人的行为完整模型
 
-- [人的行为的生成：总览](./human-behaviour-overview.md) v0.2
-- [框架：目的的排序](./framework-ordering-purposes.md) v0.1
-- [人的目的：类型与生成机制](./human-purposes.md) v0.7
-- [活动：目的怎样落到行为上](./activity-and-purpose.md) v0.4
-- [反馈、情绪与习惯：行为怎样被维持和改变](./feedback-emotion-and-habit.md) v0.2
+- [人的行为的生成：总览](./human-behaviour-overview.md) v0.3
+  - [人的行为的生成：前人对照](./human-behaviour-overview-prior-work.md) v0.1
+- [框架：目的的排序](./framework-ordering-purposes.md) v0.3
+  - [《框架：目的的排序》前人对照](./framework-ordering-purposes-prior-work.md) v0.2
+- [人的目的：类型与生成机制](./human-purposes.md) v0.8
+  - [《人的目的：类型与生成机制》前人对照](./human-purposes-prior-work.md) v0.2
+- [活动：目的怎样落到行为上](./activity-and-purpose.md) v0.6
+  - [《活动：目的怎样落到行为上》前人对照](./activity-and-purpose-prior-work.md) v0.2
+- [反馈、情绪与习惯：行为怎样被维持和改变](./feedback-emotion-and-habit.md) v0.4
+  - [《反馈、情绪与习惯》前人对照](./feedback-emotion-and-habit-prior-work.md) v0.2
 
 ## 相关哲学专题
 

@@ -2,7 +2,7 @@
 title: "网站更新记录"
 description: "记录网站版本、发布日期、新增与重要修订，以及对阅读和引用的影响。"
 author: SL
-version: "1.38.0"
+version: "1.39.0"
 created: "2026-11-02"
 updated: "2026-11-29"
 published: "2026-11-02"
@@ -11,6 +11,12 @@ kind: release
 ---
 
 网站版本记录一批公开内容与阅读结构的变化；每篇文章继续保留自己的版本和更新日期。
+
+<a id="v0-47-0"></a>
+
+## v0.47.0 · 2026-11-29
+
+更新[「人的行为完整模型」](./philosophy/index.md#human-behaviour-model)的五篇正文，另发表系列总对照与四篇分章前人对照。
 
 <a id="v0-46-0"></a>
 

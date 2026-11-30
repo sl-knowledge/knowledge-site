@@ -25,10 +25,15 @@
           "title": "人的行为完整模型",
           "slugs": [
             "philosophy/human-behaviour-overview",
+            "philosophy/human-behaviour-overview-prior-work",
             "philosophy/framework-ordering-purposes",
+            "philosophy/framework-ordering-purposes-prior-work",
             "philosophy/human-purposes",
+            "philosophy/human-purposes-prior-work",
             "philosophy/activity-and-purpose",
-            "philosophy/feedback-emotion-and-habit"
+            "philosophy/activity-and-purpose-prior-work",
+            "philosophy/feedback-emotion-and-habit",
+            "philosophy/feedback-emotion-and-habit-prior-work"
           ]
         }
       ]
@@ -277,10 +282,24 @@
       "role": "系列总览",
       "bookReference": "人的行为完整模型",
       "readings": [
+        "philosophy/human-behaviour-overview-prior-work",
         "philosophy/framework-ordering-purposes",
         "philosophy/human-purposes",
         "philosophy/activity-and-purpose",
         "philosophy/feedback-emotion-and-habit"
+      ]
+    },
+    "philosophy/human-behaviour-overview-prior-work": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "系列总对照",
+      "bookReference": "人的行为完整模型",
+      "readings": [
+        "philosophy/human-behaviour-overview",
+        "philosophy/framework-ordering-purposes-prior-work",
+        "philosophy/human-purposes-prior-work",
+        "philosophy/activity-and-purpose-prior-work",
+        "philosophy/feedback-emotion-and-habit-prior-work"
       ]
     },
     "philosophy/framework-ordering-purposes": {
@@ -289,8 +308,19 @@
       "role": "框架",
       "bookReference": "人的行为完整模型",
       "readings": [
+        "philosophy/framework-ordering-purposes-prior-work",
         "philosophy/human-behaviour-overview",
         "philosophy/human-purposes"
+      ]
+    },
+    "philosophy/framework-ordering-purposes-prior-work": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "框架篇对照",
+      "bookReference": "人的行为完整模型",
+      "readings": [
+        "philosophy/framework-ordering-purposes",
+        "philosophy/human-behaviour-overview-prior-work"
       ]
     },
     "philosophy/human-purposes": {
@@ -299,8 +329,19 @@
       "role": "目的",
       "bookReference": "人的行为完整模型",
       "readings": [
+        "philosophy/human-purposes-prior-work",
         "philosophy/human-behaviour-overview",
         "philosophy/activity-and-purpose"
+      ]
+    },
+    "philosophy/human-purposes-prior-work": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "目的篇对照",
+      "bookReference": "人的行为完整模型",
+      "readings": [
+        "philosophy/human-purposes",
+        "philosophy/human-behaviour-overview-prior-work"
       ]
     },
     "philosophy/activity-and-purpose": {
@@ -309,8 +350,19 @@
       "role": "活动与强度",
       "bookReference": "人的行为完整模型",
       "readings": [
+        "philosophy/activity-and-purpose-prior-work",
         "philosophy/human-behaviour-overview",
         "philosophy/feedback-emotion-and-habit"
+      ]
+    },
+    "philosophy/activity-and-purpose-prior-work": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "活动篇对照",
+      "bookReference": "人的行为完整模型",
+      "readings": [
+        "philosophy/activity-and-purpose",
+        "philosophy/human-behaviour-overview-prior-work"
       ]
     },
     "philosophy/feedback-emotion-and-habit": {
@@ -319,7 +371,18 @@
       "role": "反馈、情绪与习惯",
       "bookReference": "人的行为完整模型",
       "readings": [
+        "philosophy/feedback-emotion-and-habit-prior-work",
         "philosophy/human-behaviour-overview"
+      ]
+    },
+    "philosophy/feedback-emotion-and-habit-prior-work": {
+      "section": "philosophy",
+      "group": "human-behaviour-model",
+      "role": "反馈篇对照",
+      "bookReference": "人的行为完整模型",
+      "readings": [
+        "philosophy/feedback-emotion-and-habit",
+        "philosophy/human-behaviour-overview-prior-work"
       ]
     },
     "science/why-weight-loss-slows-down": {
