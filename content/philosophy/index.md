@@ -2,7 +2,7 @@
 title: "哲学思想"
 description: "关于宇宙、结构形成、生命、认知与知识活动的哲学思考，保存研究方向背后的基本问题。"
 author: "SL"
-version: "0.9"
+version: "0.10"
 created: "2026-11-10"
 updated: "2026-11-29"
 published: "2026-11-10"
