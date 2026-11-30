@@ -2,7 +2,7 @@
 title: "网站更新记录"
 description: "记录网站版本、发布日期、新增与重要修订，以及对阅读和引用的影响。"
 author: SL
-version: "1.39.0"
+version: "1.40.0"
 created: "2026-11-02"
 updated: "2026-11-29"
 published: "2026-11-02"
@@ -11,6 +11,12 @@ kind: release
 ---
 
 网站版本记录一批公开内容与阅读结构的变化；每篇文章继续保留自己的版本和更新日期。
+
+<a id="v0-48-0"></a>
+
+## v0.48.0 · 2026-11-29
+
+[「人的行为完整模型」](./philosophy/index.md#human-behaviour-model)的五篇正文与四篇分章前人对照已修订。[原总对照](./philosophy/human-behaviour-overview-prior-work.md)改为分章前人对照索引。《人的目的》新增事前预测检验附录。
 
 <a id="v0-47-0"></a>
 
