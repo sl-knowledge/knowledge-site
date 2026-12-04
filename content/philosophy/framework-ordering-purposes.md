@@ -2,15 +2,15 @@
 title: "框架：目的的排序"
 description: "框架，是决定多个目的之间的先后次序、并为这一次序提供解释的结构。"
 author: "SL"
-version: "0.4"
+version: "0.5"
 created: "2026-11-29"
-updated: "2026-11-29"
+updated: "2026-12-04"
 published: "2026-11-29"
 publish: true
 kind: article
 ---
 
-v0.4 草稿 · 2026-11-29
+v0.5 · 2026-12-04
 
 ---
 
@@ -84,6 +84,16 @@ v0.4 草稿 · 2026-11-29
 
 两者都是在各自条件下形成的结构，没有一方天然更高。
 
+**【部分对应】认知失调。** 封闭的框架遇到不符合的结果时，可以改变对结果的解释，同时保留原来的排序。Festinger（1957，第 1 章）提出，相互冲突的认知会产生减轻失调的压力，改变相关认知或加入相容的新认知都能缓解失调。他把失调的强度与认知的改变阻力分开讨论。认知越重要，失调可能越强。改变已有行为的代价，则可能使相关认知更难改变。本文进一步问的是，解释变了以后，用来给目的排序的框架有没有修订。
+
+**【猜想】群体中的筛选。** 封闭框架难以由持有者根据反证修订时，群体层面的纠错可能主要来自持有者退出、下一代不再接受，以及外部压力改变框架得以维持的条件。谁继续遵循这套排序，与排序本身有没有改变，需要分别观察。
+
+**【猜想】投入与修订。** 在反证强度相近时，为一个框架所作的难以撤回的投入越大，持有者可能越难修改它的核心排序。Festinger 关于认知重要性和改变阻力的区分为这个猜想提供了线索。检验时可以比较事前投入不同的人，分别记录他们后来是否修改了解释和排序。
+
+**一个有争议的观察案例。** 《当预言失败时》（Festinger、Riecken 与 Schachter，1956）报告，末日预言落空后，一些核心成员认为团体的行动使灾难得以避免，短期内也更积极地向外传播。研究团队以参与观察者的身份进入团体，实地调查只跟踪了同一个运动在两地的成员。Kelly（2026）依据后来开放的档案，指出预言落空前已有积极传播，事后也有成员迅速放弃信念，并据此质疑原书对整体走向的叙述。Baggio 与 Amouroux（2026）对档案能否证明研究者有意误报提出异议。这个案例可以用来讨论如何辨认事后的解释，证据不足以判定反证会加强原有信念。
+
+**重复实验的结果。** Vaidis 等（2024）在 39 个实验室用写作任务复核诱导服从范式。预注册的主分析比较了高选择与低选择条件下写反态度文章的参与者，未发现预期的态度差异。高选择条件下，写反态度文章与写中性文章的两组仍有态度差异。复核针对这一实验中选择程度的效应。真实群体怎样回应反证，仍需另行研究。
+
 **框架之上的一层。** 把框架本身，包括自己的框架，看作在特定条件下形成的结构，称为二阶反思（second-order reflection）。处在这一层时，他人的框架被看作与自己的框架同类的现象，不必用自己的框架去衡量。看清一个框架，与选择按什么框架行动，是两件事。
 
 二阶反思本身也处在某一框架之中：把一切框架都看作现象，这一看法也是一种排序。因此，中性只是描述层的立场；在选择的层面，持有者仍会作出质的区分。
@@ -123,7 +133,7 @@ v0.4 草稿 · 2026-11-29
 
 - 【未核对】价值的相对优先次序与冲突中的选择（Schwartz, 1992）。
 - 【未核对】组织实际奖励的行为与组织所期望的行为可能分离（Kerr, 1975）。
-- 【未核对】结果与信念冲突时，改变解释是减轻认知失调（cognitive dissonance）的一种途径（Festinger, 1957）。
+- Festinger（1957）的认知失调对照见第四节。理论、历史个案和重复实验的出处见下方参考文献。
 - 【未核对】群体与可信性结构（plausibility structure）对世界观的维持作用（Berger & Luckmann, 1966）。
 - 【未核对】意义在人的动机中的作用（Frankl, 1946）。
 - 【原文已核】理性与行动动机；平静的激情和猛烈的激情。[休谟《人性论》第二卷第三部分第三节](https://davidhume.org/texts/t/2/3/3)
@@ -133,9 +143,21 @@ v0.4 草稿 · 2026-11-29
 
 ---
 
+## 参考文献
+
+- 【原文已核】Festinger, L.（1957）。[*A Theory of Cognitive Dissonance*，第 1 章](https://doi.org/10.1515/9781503620766-002)，第 16–22、24–28 页。[原文节选](https://fromm-online.org/wp-content/uploads/excerpts/Festinger_L_1957_D-012-Ex.pdf#page=4)。
+- 【原文已核】Festinger, L., Riecken, H. W., & Schachter, S.（1956）。[*When Prophecy Fails*（《当预言失败时》）](https://www.projectavalon.net/lib/Leon%20Festinger%2C%20Henry%20W.%20Riecken%2C%20Stanley%20Schachter%20-%20When%20Prophecy%20Fails.pdf)，第六、七章及方法附录。University of Minnesota Press。
+- 【原文已核】Vaidis, D. C., 等（2024）。[*A Multilab Replication of the Induced-Compliance Paradigm of Cognitive Dissonance*](https://doi.org/10.1177/25152459231213375)。*Advances in Methods and Practices in Psychological Science*, 7(1)。
+- Kelly, T.（2026，2025 年在线发表）。[*Debunking “When Prophecy Fails”*](https://doi.org/10.1002/jhbs.70043)。*Journal of the History of the Behavioral Sciences*, 62(1), e70043。
+- Baggio, S., & Amouroux, R.（2026）。[*When Criticism Fails: An Answer to Kelly (2026) on Debunking When Prophecy Fails*](https://doi.org/10.1002/jhbs.70076)。*Journal of the History of the Behavioral Sciences*, 62(4), e70076。
+
+---
+
 ## 修订记录
 
 - v0.1（2026-11-29）：初稿。
 - v0.2（2026-11-29）：地位标签统一为定义、立场、定理、猜想、类比。
 - v0.3（2026-11-29）：按前人对照修订：第一节写明框架的两部分（排序与解释）并对照休谟，写明"持有即认同"并对照 Frankfurt；第二节加入"按质排序，不按强度排序"并对照泰勒；第四节注明二阶反思本身也处在某一框架之中；第五节引泰勒；第八节补入休谟、Frankfurt、泰勒、韦伯。
 - v0.4（2026-11-29）：标明休谟类比与泰勒对照的边界，纠正 Frankfurt 的转述，重标来源。
+
+- v0.5（2026-12-04）：核对 Festinger 第一章，补充第四节的部分对应、个案争议与重复实验结果，增加两个猜想。

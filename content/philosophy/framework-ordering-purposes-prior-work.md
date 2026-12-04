@@ -1,19 +1,19 @@
 ---
 title: "《框架：目的的排序》前人对照"
-description: "框架篇与泰勒、Frankfurt、韦伯、休谟的对照。"
+description: "框架篇与泰勒、Frankfurt、韦伯、休谟及 Festinger 的对照。"
 author: "SL"
-version: "0.3"
+version: "0.4"
 created: "2026-11-29"
-updated: "2026-11-29"
+updated: "2026-12-04"
 published: "2026-11-29"
 publish: true
 kind: article
 ---
 
-日期：2026-11-29
-版本：v0.3
-对照的章节：第三篇《框架：目的的排序》v0.4
-对照的前人：查尔斯·泰勒《自我的根源》；Harry Frankfurt《意志自由与人的概念》；马克斯·韦伯《经济与社会》；大卫·休谟《人性论》
+日期：2026-12-04
+版本：v0.4
+对照的章节：第三篇《框架：目的的排序》v0.5
+对照的前人：查尔斯·泰勒《自我的根源》；Harry Frankfurt《意志自由与人的概念》；马克斯·韦伯《经济与社会》；大卫·休谟《人性论》；Leon Festinger《认知失调理论》
 
 ## 〇、人选
 
@@ -21,6 +21,7 @@ kind: article
 | --- | --- | --- | --- |
 | 最近的邻居 | 起点或方法与本章最接近 | 查尔斯·泰勒 | 框架（frameworks）；强评价（strong evaluation）；生活离善更近或更远 |
 | 最近的邻居（补充） | 在个别主张上最接近 | Frankfurt；韦伯 | 二阶欲望与二阶意志；价值理性行动 |
+| 最近的邻居（补充） | 对照面对反证时怎样改变解释 | Leon Festinger | 认知失调、改变阻力 |
 | 最强的对手 | 相反立场中最有力者 | 休谟 | 理性是激情的奴隶；理性本身不能成为行动的动机 |
 | 当代学者 | 当代哲学家 | 查尔斯·泰勒（另见 Frankfurt） | 同上 |
 
@@ -38,6 +39,8 @@ kind: article
 | 8 | 二阶反思：把框架本身看作在特定条件下形成的结构；看清与选择是两件事 | 定义；立场 |
 | 9 | 意义感：活动与框架中排在最前的目的连通时出现 | 猜想 |
 | 10 | 共享框架形成群体；群体以重复的周期维持框架，并成为外部框架 | 猜想 |
+| 11 | 封闭框架的群体层面纠错可能主要来自退出、代际更替与外部压力 | 猜想 |
+| 12 | 难以撤回的投入越大，核心排序可能越难修订 | 猜想 |
 
 ## 二、前人逐条对照
 
@@ -50,6 +53,7 @@ kind: article
 | 2、4 | 韦伯 | 价值理性行动由对行为本身价值的信念所引导，独立于成功前景。四种行动取向是理想类型，现实行动很少仅以一种方式取向 | 部分对应：行动本身的价值可以参与排序。本文的框架可影响多种行动取向 | 【原文已核】《经济与社会》第一章第 2 节，第 24–26 页，Roth 与 Wittich 英译 |
 | 3 | 休谟 | 理性本身不能提供行动动机，因果推理可为激情辨明对象和手段 | 部分对应：可与框架的认知解释相比。排序是否具有动机力量是本文的问题 | 【原文已核】《人性论》第二卷第三部分第三节 |
 | 3 | 休谟 | 平静的欲望与倾向也是激情，通常较少引起显著的感受 | 【类比】本文把平静与猛烈的激情和快慢变量作比较。变化速度是本文引入的维度 | 【原文已核】同上 |
+| 7、12 | Festinger | 改变认知或加入相容的认知可缓解失调。失调强度与改变阻力是两个问题 | 部分对应：可对照通过另作解释来维持排序的现象。投入与核心排序修订的关系属于本文猜想 | 【原文已核】《认知失调理论》第 1 章，第 16–22、24–28 页 |
 | 9 | 泰勒 | 人会在所理解的善中定位自己，并据此衡量人生 | 部分对应：前人支持善与意义的联系。「手头活动连到顶层目的便产生意义感」是本文的猜想 | 【原文已核】《自我的根源》第一部分第 2 章，1989 年英文版 |
 
 ## 三、真正的分歧
@@ -107,18 +111,26 @@ kind: article
 
 - 待检验的问题是，延迟行动是否让认同的排序有更多机会参与。
 - Kerr（1975）"奖励甲而期望乙"：外部框架与内外冲突的去向，可在《组织的奖励系统》中展开。
-- Festinger（1957）的认知失调：封闭框架如何对不符合的结果另作解释。
+- 比较封闭框架面对相似反证时的三项变化：成员是否留下、解释是否改变、核心排序是否修订。
 - 韦伯《新教伦理与资本主义精神》中的"天职"：框架如何把工作从手段变为本身即目的。
 - Berger & Luckmann（1966）的可信性结构：群体如何维持框架。
 
 ## 来源
 
+- 【原文已核】Festinger, L.（1957）。[*A Theory of Cognitive Dissonance*，第 1 章](https://doi.org/10.1515/9781503620766-002)，第 16–22、24–28 页。[原文节选](https://fromm-online.org/wp-content/uploads/excerpts/Festinger_L_1957_D-012-Ex.pdf#page=4)。
+- 【原文已核】Festinger, L., Riecken, H. W., & Schachter, S.（1956）。[*When Prophecy Fails*（《当预言失败时》）](https://www.projectavalon.net/lib/Leon%20Festinger%2C%20Henry%20W.%20Riecken%2C%20Stanley%20Schachter%20-%20When%20Prophecy%20Fails.pdf)，第六、七章及方法附录。University of Minnesota Press。
+- 【原文已核】Vaidis, D. C., 等（2024）。[*A Multilab Replication of the Induced-Compliance Paradigm of Cognitive Dissonance*](https://doi.org/10.1177/25152459231213375)。*Advances in Methods and Practices in Psychological Science*, 7(1)。
+- Kelly, T.（2026，2025 年在线发表）。[*Debunking “When Prophecy Fails”*](https://doi.org/10.1002/jhbs.70043)。*Journal of the History of the Behavioral Sciences*, 62(1), e70043。
+- Baggio, S., & Amouroux, R.（2026）。[*When Criticism Fails: An Answer to Kelly (2026) on Debunking When Prophecy Fails*](https://doi.org/10.1002/jhbs.70076)。*Journal of the History of the Behavioral Sciences*, 62(4), e70076。
+
 - 【原文已核】[休谟《人性论》第二卷第三部分第三节](https://davidhume.org/texts/t/2/3/3)，Hume Texts Online 校订本。
 - 【原文已核】[Frankfurt《意志自由与人的概念》（1971），第 7–11 页](https://www.sci.brooklyn.cuny.edu/~schopra/Persons/Frankfurt.pdf)，《The Journal of Philosophy》68(1)。
 - 【原文已核】[泰勒《自我的根源》（1989）第一部分第 1–2 章](https://djvu.online/file/d8qF6IihNxuai)，Harvard University Press 英文版。
 - 【原文已核】[韦伯《经济与社会》第一章第 2 节，第 24–26 页](https://cssplatformbytha.com/wp-content/uploads/2024/10/Max-Weber-Economy-and-Society_-An-Outline-of-Interpretive-Sociology-1978-University-of-California-Press.pdf)，Roth 与 Wittich 英译。
-- 【未核对】Kerr（1975）、Festinger（1957）、Berger & Luckmann（1966），以及韦伯关于“天职”的相关段落，待下一轮对照。
+- 【未核对】Kerr（1975）、Berger & Luckmann（1966），以及韦伯关于“天职”的相关段落，待下一轮对照。
 
 ## 修订记录
 
 - v0.3（2026-11-29）：纠正 Frankfurt 的 wanton 对照，标明休谟的类比与泰勒的部分对应，补入韦伯理想类型的限定。
+
+- v0.4（2026-12-04）：补入 Festinger 的部分对应及证据边界，对齐正文第四节的两个猜想。

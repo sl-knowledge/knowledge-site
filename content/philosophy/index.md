@@ -2,9 +2,9 @@
 title: "哲学思想"
 description: "关于宇宙、结构形成、生命、认知与知识活动的哲学思考，保存研究方向背后的基本问题。"
 author: "SL"
-version: "0.10"
+version: "0.11"
 created: "2026-11-10"
-updated: "2026-11-29"
+updated: "2026-12-04"
 published: "2026-11-10"
 publish: true
 kind: "category"
@@ -32,8 +32,8 @@ kind: "category"
 
 - [人的行为的生成：总览](./human-behaviour-overview.md) v0.4
   - [分章前人对照索引](./human-behaviour-overview-prior-work.md) v0.2
-- [框架：目的的排序](./framework-ordering-purposes.md) v0.4
-  - [《框架：目的的排序》前人对照](./framework-ordering-purposes-prior-work.md) v0.3
+- [框架：目的的排序](./framework-ordering-purposes.md) v0.5
+  - [《框架：目的的排序》前人对照](./framework-ordering-purposes-prior-work.md) v0.4
 - [人的目的：类型与生成机制](./human-purposes.md) v0.9
   - [《人的目的：类型与生成机制》前人对照](./human-purposes-prior-work.md) v0.3
 - [活动：目的怎样落到行为上](./activity-and-purpose.md) v0.7

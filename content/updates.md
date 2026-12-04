@@ -2,15 +2,21 @@
 title: "网站更新记录"
 description: "记录网站版本、发布日期、新增与重要修订，以及对阅读和引用的影响。"
 author: SL
-version: "1.42.0"
+version: "1.43.0"
 created: "2026-11-02"
-updated: "2026-11-30"
+updated: "2026-12-04"
 published: "2026-11-02"
 publish: true
 kind: release
 ---
 
 网站版本记录一批公开内容与阅读结构的变化；每篇文章继续保留自己的版本和更新日期。
+
+<a id="v0-51-0"></a>
+
+## v0.51.0 · 2026-12-04
+
+更新[《框架：目的的排序》](./philosophy/framework-ordering-purposes.md)至 v0.5，同步修订[前人对照](./philosophy/framework-ordering-purposes-prior-work.md)至 v0.4。第四节核对认知失调的原始文献，补充两个猜想及其证据边界。[《二阶反思》](./framework/methods/second-order-reflection.md) v0.6 和[《证据是在更新判断，还是维护原观点？》](./applications/investment-evidence-self-check.md) v0.3.2 补入相关对照。
 
 <a id="v0-50-0"></a>
 

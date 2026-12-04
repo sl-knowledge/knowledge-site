@@ -2,9 +2,9 @@
 title: "二阶反思：把框架当作表现型"
 description: "从判断内容转向观察判断框架，用语言例子区分看见框架、解释它怎样形成和检验它是否适用。"
 author: "SL"
-version: "0.5"
+version: "0.6"
 created: "2026-11-27"
-updated: "2026-11-27"
+updated: "2026-12-04"
 published: "2026-11-27"
 publish: true
 kind: article
@@ -131,6 +131,7 @@ kind: article
 | Kegan 的主体—客体转换，Bateson 的学习层级，Argyris 与 Schön 的双环学习 | 分别提供把习以为常的结构当作对象、考察框架如何改变，以及在行动中检验支配前提的对照。 |
 | Boas、Sapir 以来的描写语言学，Slobin（1987）的 [*Thinking for Speaking*](https://doi.org/10.3765/bls.v13i0.1826)，香港中文大学 [NV Atlas](https://nvatlas.tra.cuhk.edu.hk/about.html) | 为描述语言用法、考察说话时怎样组织经验，以及比较字幕里的英语名词化与中文动词表达提供参照。第二节关于熟悉感可能影响清楚程度的评价，是本文的假设。 |
 | [Lin（2003）](https://doi.org/10.1023/A:1023665301095)、[Cheng 与 Sybesma（1999）](https://semantics.uchicago.edu/kennedy/classes/f11/na/docs/chengsybesma99.pdf)、[Huang（1984）](https://ctjhuang.scholars.harvard.edu/sites/g/files/omnuum5106/files/ctjhuang/files/1984_empty_pronouns.pdf)、[Weir（2012）](https://biblio.ugent.be/publication/6858530) | 分别供核对普通话的时间表达、名词与量词、普通话的主语省略，以及英语在特定语体下的主语省略。 |
+| [Festinger（1957），《认知失调理论》第 1 章原文节选](https://fromm-online.org/wp-content/uploads/excerpts/Festinger_L_1957_D-012-Ex.pdf#page=4) | **部分对应。** 重要的认知相冲突时，人可能采用能减轻失调的解释。这为第五节关于身份和长期投入可能使自查更难的猜想提供了一种可能机制。能否识别漏项并说出什么证据会改变标准，仍需按本文的条件观察。 |
 | Hume 关于事实与规范的区分，Weber《以学术为业》 | 可与第四节对照。理解一种立场的来由和后果之后，选择还需要自己的价值依据。 |
 
 本文把这几项工作接在一起，从看见判断用的框架，走到考察它形成的条件，再以具体例子检验它的用处和边界。问别人的问题，也用来问自己。
